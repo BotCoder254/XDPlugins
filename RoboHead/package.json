@@ -9,11 +9,11 @@
   "license": "none",
   "private": true,
   "devDependencies": {
-    "css-loader": "^1.0.0",
+    "css-loader": "^7.1.4",
     "file-loader": "^1.1.11",
     "mini-css-extract-plugin": "^0.11.2",
     "nodemon": "^1.18.7",
-    "postcss": "^7.0.32",
+    "postcss": "^8.5.26",
     "postcss-loader": "^4.0.1",
     "sass": "^1.26.10",
     "sass-loader": "^10.0.2",
